@@ -1,0 +1,36 @@
+# Clase que administra productos y clientes
+
+from modelos.producto import Producto
+from modelos.cliente import Cliente
+
+
+class Restaurante:
+
+    def __init__(self):
+        # Lista de productos
+        self.productos: list[Producto] = []
+
+        # Lista de clientes
+        self.clientes: list[Cliente] = []
+
+    # Agregar un producto
+    def agregar_producto(self, producto: Producto):
+        self.productos.append(producto)
+
+    # Agregar un cliente
+    def agregar_cliente(self, cliente: Cliente):
+        self.clientes.append(cliente)
+
+    # Mostrar productos
+    def mostrar_productos(self):
+        print("========== PRODUCTOS ==========")
+
+        for producto in self.productos:
+            print(producto)
+
+    # Mostrar clientes
+    def mostrar_clientes(self):
+        print("\n========== CLIENTES ==========")
+
+        for cliente in self.clientes:
+            print(cliente)
